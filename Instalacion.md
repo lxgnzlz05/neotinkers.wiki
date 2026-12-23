@@ -15,4 +15,4 @@
 
 Las versiones de NeoForge de Neo Tinkers' y Neo Mantle no funcionan en Fabric.
 
-**Todavía no hay descargas.** Hasta que salga la primera beta, puedes [compilarlo tú](https://github.com/Gnevoo/neotinkers/tree/fabric/1.21.1#building).
+**Descargas:** [Neo Tinkers' para Fabric](https://github.com/Gnevoo/neotinkers/releases) y [Neo Mantle para Fabric](https://github.com/Gnevoo/neomantle/releases). Usa la misma versión de los dos.
