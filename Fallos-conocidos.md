@@ -15,4 +15,5 @@
 - **Energía** de las herramientas: no está disponible para otros mods.
 - **Configuración:** los archivos usan el formato `.json5`.
 - **Paquetes de datos** hechos para la versión de NeoForge: hay que cambiar sus condiciones a `fabric:load_conditions`.
+- **Modificadores de botín** de los paquetes de datos: van en `data/<id>/mantle/loot_modifiers`.
 - **Fluidos de otros mods** que no registran textura: no se dibujan.

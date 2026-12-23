@@ -15,4 +15,5 @@
 - **Energy** of tools is not available to other mods.
 - **Configuration** files use the `.json5` format.
 - **Data packs** written for the NeoForge version must change their conditions to `fabric:load_conditions`.
+- **Loot modifiers** in data packs go in `data/<id>/mantle/loot_modifiers`.
 - **Fluids of other mods** that register no texture are not drawn.
